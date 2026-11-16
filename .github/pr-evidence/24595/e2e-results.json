@@ -1,0 +1,31 @@
+{
+  "platform": "linux",
+  "mode": "real Electron via CDP, isolated profile, X11 software rendering",
+  "results": [
+    {
+      "name": "Linux: desktop control enabled exposes global input, default off",
+      "status": "passed"
+    },
+    {
+      "name": "Enabling global input persists through a renderer reload",
+      "status": "passed"
+    },
+    {
+      "name": "Disabling desktop control hides global input and survives reload",
+      "status": "passed"
+    },
+    {
+      "name": "Re-enabling desktop control restores saved global input choice",
+      "status": "passed"
+    },
+    {
+      "name": "Disabling global input persists through reload",
+      "status": "passed"
+    },
+    {
+      "name": "No renderer exceptions during test",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}
